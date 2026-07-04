@@ -1,0 +1,6 @@
+{
+  "name": "Kinetic Performance",
+  "description": "Premium, high-fidelity fitness, nutrition, and workout logging mobile prototype with a sleek dark aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

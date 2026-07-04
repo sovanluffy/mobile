@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --brand-bg: #111317;
+  --brand-card: #1a1d24;
+  --brand-border: #1f222a;
+  --brand-text: #ffffff;
+  --brand-text-muted: #a0a5b5;
+  --brand-input-bg: #111317;
+  --brand-button-bg: #1a1d24;
+  --brand-item-hover: #232731;
+}
+
+.light-theme {
+  --brand-bg: #f8fafc;
+  --brand-card: #ffffff;
+  --brand-border: #e2e8f0;
+  --brand-text: #0f172a;
+  --brand-text-muted: #475569;
+  --brand-input-bg: #f1f5f9;
+  --brand-button-bg: #f1f5f9;
+  --brand-item-hover: #cbd5e1;
+}
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-bg-main: var(--brand-bg);
+  --color-bg-card: var(--brand-card);
+  --color-bg-input: var(--brand-input-bg);
+  --color-bg-button: var(--brand-button-bg);
+  --color-bg-hover: var(--brand-item-hover);
+  --color-border-main: var(--brand-border);
+  --color-text-main: var(--brand-text);
+  --color-text-muted: var(--brand-text-muted);
+}
+
+/* Global Overrides when .light-theme is active on any container */
+.light-theme, .light-theme * {
+  /* Main Backgrounds */
+  &.bg-\[\#111317\] { background-color: var(--brand-bg) !important; }
+  &.bg-\[\#0b0d10\] { background-color: #f1f5f9 !important; }
+  &.bg-\[\#15181e\] { background-color: var(--brand-input-bg) !important; }
+  &.bg-\[\#1a1d24\] { background-color: var(--brand-card) !important; }
+  &.bg-\[\#1e222b\] { background-color: var(--brand-input-bg) !important; }
+  &.bg-\[\#232731\] { background-color: var(--brand-item-hover) !important; }
+  &.bg-\[\#111317\]\/60 { background-color: rgba(248, 250, 252, 0.75) !important; }
+  &.bg-\[\#111317\]\/95 { background-color: rgba(248, 250, 252, 0.95) !important; }
+  &.bg-\[\#15181e\]\/90 { background-color: rgba(255, 255, 255, 0.9) !important; }
+  &.bg-\[\#1a1d24\]\/60 { background-color: rgba(255, 255, 255, 0.6) !important; }
+  &.bg-gradient-to-r.from-\[\#1a1d24\] {
+    background-image: none !important;
+    background-color: var(--brand-card) !important;
+  }
+  &.bg-gradient-to-t.from-\[\#111317\] {
+    background-image: linear-gradient(to top, var(--brand-bg), rgba(248, 250, 252, 0.2)) !important;
+  }
+  &.bg-black\/40 { background-color: rgba(0, 0, 0, 0.05) !important; }
+  &.bg-black\/85 { background-color: rgba(255, 255, 255, 0.95) !important; color: #0f172a !important; border-color: var(--brand-border) !important; }
+
+  /* Borders */
+  &.border-\[\#1f222a\] { border-color: var(--brand-border) !important; }
+  &.border-\[\#232731\] { border-color: var(--brand-border) !important; }
+  &.border-\[\#2d323e\] { border-color: var(--brand-border) !important; }
+  &.border-\[\#232731\]\/80 { border-color: var(--brand-border) !important; }
+  &.border-\[\#76e2a1\]\/30 { border-color: rgba(22, 163, 74, 0.3) !important; }
+  &.border-gray-700 { border-color: var(--brand-border) !important; }
+
+  /* Text Colors */
+  &.text-red-400 { color: #dc2626 !important; }
+
+  /* Custom tweaks for high contrast on light mode */
+  &.text-\[\#76e2a1\] { color: #16a34a !important; } /* green accent */
+  &.bg-\[\#76e2a1\] { background-color: #16a34a !important; color: white !important; }
+  &.bg-\[\#76e2a1\]\/10 { background-color: rgba(22, 163, 74, 0.1) !important; }
+  &.bg-\[\#76e2a1\]\/20 { background-color: rgba(22, 163, 74, 0.15) !important; }
+  &.border-\[\#76e2a1\]\/25 { border-color: rgba(22, 163, 74, 0.25) !important; }
+  &.border-\[\#76e2a1\]\/40 { border-color: rgba(22, 163, 74, 0.4) !important; }
+  &.border-\[\#76e2a1\] { border-color: #16a34a !important; }
+  &.text-\[\#76e2a1\]\/85 { color: rgba(22, 163, 74, 0.85) !important; }
+}
+
+/* Hide scrollbars for slick native picker elements */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
